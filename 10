@@ -1,0 +1,56 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+
+/**
+ *
+ * @author Shanvi and Gyan
+ */
+
+class ClassOne {
+    void printNumbers() {
+        System.out.println("ClassOne Output:");
+        for (int i = 1; i <= 10; i++) {
+            System.out.print(i + " ");
+        }
+        System.out.println("\n");
+    }
+}
+
+class ClassTwo {
+    void printNumbers() {
+        System.out.println("ClassTwo Output:");
+        for (int i = 1; i <= 10; i++) {
+            System.out.print(i + " ");
+        }
+        System.out.println("\n");
+    }
+}
+class ClassThree {
+    void printNumbers() {
+        System.out.println("ClassThree Output:");
+        for (int i = 1; i <= 10; i++) {
+            System.out.print(i + " ");
+        }
+        System.out.println("\n");
+    }
+}
+
+public class Shan11 {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        // TODO code application logic here
+         ClassOne c1 = new ClassOne();
+        ClassTwo c2 = new ClassTwo();
+        ClassThree c3 = new ClassThree();
+
+        // Sequential execution (NO threads)
+        c1.printNumbers();
+        c2.printNumbers();
+        c3.printNumbers();
+    }
+}
